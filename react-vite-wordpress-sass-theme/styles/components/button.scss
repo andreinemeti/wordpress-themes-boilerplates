@@ -1,0 +1,46 @@
+@use "../variables" as *;
+
+.btn {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 10px 14px;
+  border-radius: $radius-md;
+  font-weight: 600;
+  line-height: 1;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+
+  &:active {
+    transform: translateY(1px);
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+.btn--brand {
+  background: $brand;
+  color: $white;
+  box-shadow: $shadow-sm;
+
+  &:hover {
+    box-shadow: $shadow-md;
+  }
+}
+
+.btn--ghost {
+  background: transparent;
+  color: $brand;
+  border: 1px solid rgba($brand, 0.35);
+
+  &:hover {
+    background: rgba($brand, 0.08);
+  }
+}

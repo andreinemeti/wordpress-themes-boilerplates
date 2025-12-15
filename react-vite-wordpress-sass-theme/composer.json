@@ -1,0 +1,6 @@
+{
+    "name": "andrei/zaitswash-theme",
+    "require-dev": {
+        "php-stubs/wordpress-stubs": "^6.9"
+    }
+}

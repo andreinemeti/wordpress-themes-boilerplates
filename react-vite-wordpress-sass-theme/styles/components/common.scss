@@ -1,0 +1,130 @@
+@use "../variables" as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: $font-sans;
+  color: $gray-700;
+  background: $gray-100;
+  margin: 0;
+}
+
+a {
+  color: $brand;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.container {
+  width: min(1100px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.card {
+  background: $white;
+  border: 1px solid $gray-200;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-sm;
+  padding: 20px;
+}
+
+
+
+
+.react-shell {
+  border: 1px solid rgba($brand, 0.25);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .08);
+}
+
+.react-shell__content {
+  padding: 18px;
+}
+
+.nav-react {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  background: rgba($brand, 0.08);
+  border-bottom: 1px solid rgba($brand, 0.18);
+}
+
+.nav-react__brand {
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-react__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 99px;
+  background: $brand;
+  display: inline-block;
+}
+
+.nav-react__links {
+  display: flex;
+  gap: 10px;
+}
+
+.nav__link {
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-weight: 700;
+  color: #1f2430;
+  text-decoration: none;
+  border: 1px solid transparent;
+
+  &:hover {
+    border-color: rgba($brand, 0.25);
+    background: rgba($brand, 0.10);
+  }
+}
+
+.nav__link--active {
+  background: $brand;
+  color: #fff;
+}
+
+.view h2 {
+  margin: 0 0 10px;
+}
+
+.card-lite {
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #e6e8ee;
+  background: #f8f9fb;
+}
+
+.cat-wrap img {
+  border-radius: 12px;
+  display: block;
+}
+
+.cat-actions {
+  margin-top: 10px;
+}
+
+.error {
+  color: #b00020;
+  font-weight: 700;
+  margin-bottom: 10px;
+}

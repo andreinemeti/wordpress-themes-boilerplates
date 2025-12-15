@@ -1,0 +1,47 @@
+@use "../variables" as *;
+
+.nav {
+  background: $white;
+  border-bottom: 1px solid $gray-200;
+}
+
+.nav__inner {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+}
+
+.nav__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  color: $black;
+}
+
+.nav__badge {
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba($brand, 0.12);
+  color: $brand;
+  border: 1px solid rgba($brand, 0.18);
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  a {
+    color: $gray-700;
+    font-weight: 600;
+
+    &:hover {
+      color: $brand;
+      text-decoration: none;
+    }
+  }
+}
